@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "device": "M5StickC Plus2",
   "parts": [
-    { "path": "firmware/hello_world.merged.bin", "offset": 0 }
+    { "path": "hello_world.merged.bin", "offset": 0 }
   ]
 }
