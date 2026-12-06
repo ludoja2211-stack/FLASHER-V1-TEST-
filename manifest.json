@@ -1,0 +1,8 @@
+{
+  "name": "L.U.M Hello World",
+  "version": "1.0.0",
+  "device": "M5StickC Plus2",
+  "parts": [
+    { "path": "firmware/hello_world.merged.bin", "offset": 0 }
+  ]
+}
