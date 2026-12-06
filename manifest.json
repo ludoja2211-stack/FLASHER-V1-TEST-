@@ -2,6 +2,7 @@
   "name": "L.U.M Hello World",
   "version": "1.0.0",
   "device": "M5StickC Plus2",
+  "flash_size": 8388608,
   "parts": [
     { "path": "hello_world.merged.bin", "offset": 0 }
   ]
